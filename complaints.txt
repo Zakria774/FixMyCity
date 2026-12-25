@@ -1,0 +1,8 @@
+1001|za|Streetlight|1|4|zass|Assigned|wo|1|0
+1002|za|Road|5|4|rtt|Assigned|worker1|1|0
+1003|ammar|Road|3|5|Khadaye jor da|Resolved|worker1|1|0
+1004|ammar|Streetlight|1|3|Khadaye jor da|Resolved|worker1|1|0
+1005|ammar|Water|5|1|Khadaye jor da|Assigned|wo|1|0
+1006|ammar|Water|7|5|55|Assigned|worker2|1|0
+1007|ammar|Water|0|3|55|Assigned|worker2|1|0
+1008|ammar|Streetlight|7|1|55|Resolved|worker1|1|0
